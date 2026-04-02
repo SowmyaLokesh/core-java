@@ -1,0 +1,24 @@
+class Microwave {
+
+    static boolean isMicrowaveOn = false;
+    static int timer = 10;
+
+    static void checkMicrowave() {
+        if(isMicrowaveOn == false) {
+            System.out.println("Microwave is OFF");
+        } else {
+            System.out.println("Microwave is ON");
+        }
+    }
+
+    static void turnOnMicrowave() {
+        System.out.println("Turning ON Microwave");
+        isMicrowaveOn = true;
+    }
+
+    static int getTimer() {
+        return timer;
+    }
+}
+
+
